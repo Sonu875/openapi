@@ -1,0 +1,19 @@
+openapi.yaml
+  s_8c67546b100738::t_c76bdd952788cd 22648-22649,22750-22790
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "bca4d1b60882d7395fbbc7d82eb8d8f6294d017c",
+  "prompts": {},
+  "sessions": {
+    "s_8c67546b100738": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f21bca8c-1b0a-4f3f-818e-b5c06c7585d7",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Sonu Singh <ssonu@paloaltonetworks.com>"
+    }
+  }
+}
